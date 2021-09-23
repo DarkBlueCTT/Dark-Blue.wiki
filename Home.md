@@ -29,7 +29,7 @@
 
 # Getting Started
 
-### Configuring an Image Using the Image Configuration Tool
+### [Configuring an Image Using the Image Configuration Tool](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Configuring-an-Image-Using-the-Image-Configuration-Tool)
 ### Creating a Virtual Machine
 ### Running the Generator
 ### Simulating a Practice Round
