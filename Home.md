@@ -51,4 +51,6 @@ Please check the [GitHub repository](https://github.com/DarkBlueCTT/Dark-Blue/is
 
 # Contributing 
 
+Check back soon for contributing guidelines.
+
 <br>
