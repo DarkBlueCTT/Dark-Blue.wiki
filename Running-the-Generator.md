@@ -1,6 +1,8 @@
 # Running the Generator
 It would be easiest to download the generator and scoring engine on the virtual machine from the Github release. If desired, they can be loaded from the host computer using drag and drop or shared files, which requires installing VirtualBox Guest Additions on the virtual machine. One of these methods could also be used to load the .JSON file produced by the image configuration tool.
 
+## [Check the output of the back end help flag here.](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Back-End-Flags)
+
 ## Loading the Generator and Configuration File
 
 The generator and scoring engine are packaged together and compiled to binary executables for Linux or Windows, called `Dark_Blue_Linux` or `Dark_Blue_Windows`, respectively. Each will only work with the designated operating system. 
