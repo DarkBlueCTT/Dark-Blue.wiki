@@ -29,6 +29,7 @@
 
 # Getting Started
 
+### [How it Works](https://github.com/DarkBlueCTT/Dark-Blue/wiki/How-it-Works)
 ### [Configuring an Image Using the Image Configuration Tool](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Configuring-an-Image-Using-the-Image-Configuration-Tool)
 ### [Creating a Virtual Machine](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Creating-a-Virtual-Machine)
 ### [Running the Generator](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Running-the-Generator)
