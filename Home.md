@@ -36,6 +36,18 @@
 
 <br>
 
+# Known Issues in Alpha 1.0.0
+
+Please check the [GitHub repository](https://github.com/DarkBlueCTT/Dark-Blue/issues) for more up-to-date information as well as to submit bug reports.
+
+- The back end generator does not check each object in the JSON file to make sure it has the correct fields to create the object for the scoring engine. If an item in the JSON file is missing a field, the generator will likely terminate with a KeyError. Checking of JSON objects is being reimplemented and will stop the generator from terminating when this issue occurs. 
+- Reloading when using the image configuration tool either by using Control+R, F5, or the Refresh button in the settings panel kind of breaks everything and will force you to re-open the tool and reload your configuration file. No data should be lost, but it's still kind of annoying. Please don't reload.
+- Scoring of Windows service startup states is currently not implemented.
+- There's currently no GUI for the generator/scoring engine.
+- There are some instances of question files being scored twice on Windows. Only happens sometimes.
+
+<br>
+
 # Contributing 
 
 <br>
