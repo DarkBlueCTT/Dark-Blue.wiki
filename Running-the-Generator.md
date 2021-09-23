@@ -26,7 +26,7 @@ Any items listed as requiring manual configuration should be completed prior to 
 
 **It is strongly recommended that the virtual machine be shutdown and cloned after manual configuration and before running the generator. It is also recommended to take a screenshot of the original image before running the generator to avoid wasting time reconfiguring images.**
 
-See [[#Making Snapshots and Clones]]
+See [Making Snapshots and Clones](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Making-Snapshots-and-Clones)
 
 <br>
 
