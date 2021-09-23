@@ -42,6 +42,6 @@ See [Making Snapshots and Clones](https://github.com/DarkBlueCTT/Dark-Blue/wiki/
 #### Linux
 1) Open a terminal. This can be done easily by right clicking on the desktop and selecting 'Open terminal here'.
 2) Navigate to the directory where the Dark Blue back end program is, the desktop of the user is recommended.
-3) Type `./Dark_Blue_Linux`, followed by any desired command line arguments.
+3) Type `./Dark_Blue_Linux`, followed by any desired command line arguments. Note: You may have to make the file executable using the command `chmod u+x Dark_Blue_Linux` before running.
 4) The only required flag is the `-f` flag, followed by the name of a file. The file should be a `.json` format and include the configuration for a Dark Blue virtual machine image. It is recommended to place both the executable Dark Blue file as well as the JSON file on the desktop, or at least in the same directory. Example: `./Dark_Blue_Linux -f training_round_one.json` would load the file `training_round_one.json` which is in the same directory as `Dark_Blue_Linux`.
 5) The generator will run and automatically configure any items that are able to be automatically configured by the generator, while also setting up the scoring engine. The scoring engine will start running immediately after the generator is complete.
