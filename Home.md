@@ -32,7 +32,7 @@
 ### [Configuring an Image Using the Image Configuration Tool](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Configuring-an-Image-Using-the-Image-Configuration-Tool)
 ### [Creating a Virtual Machine](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Creating-a-Virtual-Machine)
 ### [Running the Generator](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Running-the-Generator)
-### [https://github.com/DarkBlueCTT/Dark-Blue/wiki/Simulating-a-Practice-Round](Simulating a Practice Round)
+### [Simulating a Practice Round](https://github.com/DarkBlueCTT/Dark-Blue/wiki/Simulating-a-Practice-Round)
 
 <br>
 
